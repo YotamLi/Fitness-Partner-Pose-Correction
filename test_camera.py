@@ -1,3 +1,11 @@
+"""
+Camera Test Script
+
+This script is used to verify whether OpenCV can access the local camera correctly.
+It tests the available camera device, opens the camera stream, reads frames, and displays
+a live preview window. This is mainly used for debugging camera permission, camera index,
+and OpenCV backend issues before running the main application.
+"""
 import cv2
 
 for i in range(5):

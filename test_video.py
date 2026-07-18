@@ -1,3 +1,11 @@
+"""
+Video Test Script
+
+This script is used to verify whether OpenCV can open and read a reference video file correctly.
+It checks whether the video path exists, whether the video can be opened, and whether the first
+frame can be read successfully. This is mainly used for debugging video path or codec issues
+before loading the video into the main application.
+"""
 import cv2
 import os
 
