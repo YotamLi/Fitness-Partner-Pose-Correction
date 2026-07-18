@@ -35,11 +35,11 @@ The system also includes a fallback mechanism. If the selected joint is not full
 
 ### High Similarity Example
 
-![High Similarity Demo](assets/high_similarity.jpg)
+![High Similarity Demo](assets/high_similarity_demo.jpg)
 
 ### Low Similarity Example
 
-![Low Similarity Demo](assets/low_similarity.jpg)
+![Low Similarity Demo](assets/low_similarity_demo.jpg)
 
 ## Project Structure
 
